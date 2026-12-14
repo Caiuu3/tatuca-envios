@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="casco"><path d="M88 276C88 178 142 122 222 122s136 56 136 154z"/></clipPath></defs>
+  <path d="M346 258c22 4 36 14 44 30" fill="none" stroke="#E58F6F" stroke-width="15" stroke-linecap="round"/>
+  <g fill="#E58F6F"><rect x="128" y="250" width="32" height="50" rx="13"/><rect x="296" y="250" width="32" height="50" rx="13"/></g>
+  <g fill="#F7C3AB"><rect x="166" y="254" width="32" height="46" rx="13"/><rect x="258" y="254" width="32" height="46" rx="13"/></g>
+  <g transform="rotate(-4 222 92)">
+    <rect x="164" y="44" width="116" height="88" rx="6" fill="#FCFDFF"/>
+    <path d="M164 62h116" stroke="#C9D3F2" stroke-width="4"/>
+    <rect x="209" y="44" width="26" height="88" fill="#9BE8C4"/>
+    <rect x="246" y="98" width="24" height="18" rx="3" fill="#C9D3F2"/>
+  </g>
+  <g clip-path="url(#casco)">
+    <path d="M60 100h320v200H60z" fill="#F0A587"/>
+    <g fill="none" stroke="#FAD0BB" stroke-width="15"><path d="M176 110c-18 54-20 116-10 180"/><path d="M222 110c-4 54-4 116 0 180"/><path d="M268 110c12 54 12 116 2 180"/></g>
+    <path d="M60 262h320v30H60z" fill="#E58F6F"/>
+  </g>
+  <g fill="#E58F6F"><ellipse cx="112" cy="164" rx="13" ry="27" transform="rotate(-24 112 164)"/><ellipse cx="138" cy="160" rx="13" ry="27" transform="rotate(8 138 160)"/></g>
+  <path d="M150 204c-12-28-48-30-72-8-20 18-38 34-60 45-10 5-8 20 4 22 34 5 70 5 96-4 24-8 42-28 32-55z" fill="#FAD0BB"/>
+  <circle cx="20" cy="250" r="9" fill="#141B3C"/>
+  <circle cx="91" cy="216" r="8" fill="#141B3C"/><circle cx="88.500" cy="213" r="2.600" fill="#FCFDFF"/>
+  <path d="M52 254c13 2 25 0 35-7" fill="none" stroke="#141B3C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="117" cy="236" r="9" fill="#F0A587"/>
+</svg>

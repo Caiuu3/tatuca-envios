@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1E3A9E">
+<title>Etiquetas · Tatuca</title>
+<link rel="icon" href="/tatu.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="apptabs" aria-label="Aplicações"><a href="/">Envios</a><a href="/etiquetas/" aria-current="page">Etiquetas</a></nav>
+<div class="band"><header class="top wrap">
+  <span class="logo">Tatuca</span>
+  <h1>Etiquetas da TI</h1>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+</header></div>
+
+ <main class="mesa wrap">
+  <section class="form" aria-label="Dados da etiqueta">
+   <div class="field" data-for="city">
+    <label for="city">Unidade de destino <b class="ok">OK</b></label>
+    <input id="city" maxlength="70" autocomplete="off" placeholder="Exemplo: Filial Norte">
+   </div>
+   <div class="field" data-for="manager">
+    <label for="manager">Aos cuidados de <b class="ok">OK</b></label>
+    <input id="manager" maxlength="70" autocomplete="off" placeholder="Nome completo">
+   </div>
+   <div class="field" data-for="items">
+    <label for="items">Equipamentos <b class="ok">OK</b></label>
+    <textarea id="items" rows="6" spellcheck="false" placeholder="2 | Computadores&#10;1 | Monitor&#10;1 | Teclado" aria-describedby="hint error"></textarea>
+   </div>
+   <p class="hint" id="hint">Uma linha por equipamento: quantidade | nome. Até 12 tipos, nome com até 80 caracteres.</p>
+
+   <div class="ruler" aria-label="Capacidade da folha">
+    <span id="types">0/12 tipos</span>
+    <div class="bar" id="bar" aria-hidden="true"></div>
+    <span id="fitTxt">Fonte 100%</span>
+   </div>
+   <p class="error" id="error" role="alert"></p>
+
+   <button id="print" class="go" type="button" disabled>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg>
+    <span>Imprimir etiqueta</span>
+   </button>
+   <p class="small">A4 vertical · escala 100% · sem cabeçalhos e rodapés. Deixe as bordas livres para a fita. Os dados ficam só nesta página.</p>
+  </section>
+
+  <section class="stage" aria-label="Prévia da etiqueta A4">
+   <div class="beam" id="beam" aria-hidden="true"></div>
+   <div class="fitbox" id="fitbox">
+    <article id="label">
+     <div class="l-top"><img src="/tatu.svg" alt=""><b>Tatuca</b><span>Expedição da TI</span></div>
+     <div class="l-dest"><small>Destino</small><h2 id="destination">Destino da entrega</h2></div>
+     <div class="l-who"><small>Aos cuidados de</small><strong id="responsible">Nome do responsável</strong></div>
+     <table>
+      <thead><tr><th>Equipamentos</th><th>Qtd.</th></tr></thead>
+      <tbody id="rows"></tbody>
+     </table>
+     <footer class="l-foot">
+      <svg class="pg" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 45 42H3z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M24 17v12" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="35.5" r="2.8" fill="currentColor"/></svg>
+      <div class="l-warn"><strong>Frágil: equipamentos de TI</strong><span>Manuseie com cuidado. Evite impactos e umidade.</span></div>
+      <svg class="pg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-label="Frágil" role="img"><path d="M14 5h20l-2 14a8 8 0 0 1-16 0z"/><path d="M24 27v13M16 43h16"/><path d="M22 6l3 6-3 3 3 4"/></svg>
+      <svg class="pg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-label="Este lado para cima" role="img"><path d="M15 42V10M9 16l6-7 6 7M33 42V10M27 16l6-7 6 7M7 44h34"/></svg>
+      <svg class="pg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-label="Proteger da umidade" role="img"><path d="M5 24a19 15 0 0 1 38 0z"/><path d="M24 24v14a4 4 0 0 1-8 0"/><path d="M10 5v4M20 3v4M32 4v4M40 7v4"/></svg>
+     </footer>
+    </article>
+   </div>
+  </section>
+ </main>
+<script src="app.js"></script>
+</body>
+</html>

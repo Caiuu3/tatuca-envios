@@ -1,0 +1,11 @@
+{
+  "name": "tatuca-envios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Controle dos volumes que a TI despacha para outras unidades, com prazo, foto, comprovante e etiqueta.",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node demo/demo.js"
+  },
+  "engines": { "node": ">=18" }
+}
